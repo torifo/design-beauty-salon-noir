@@ -64,6 +64,6 @@ Restart the agent; it is matched automatically by the skill's `description` (ski
 
 ## 同シリーズ
 
-- [`ivoire`](../ivoire/) — 銀座白基調メゾン
-- [`rouge`](../rouge/) — フレンチ・ベルベット
-- [`wabi`](../wabi/) — 和モダン・侘び寂び
+- [`ivoire`](https://github.com/torifo/design-beauty-salon-ivoire) — 銀座白基調メゾン
+- [`rouge`](https://github.com/torifo/design-beauty-salon-rouge) — フレンチ・ベルベット
+- [`wabi`](https://github.com/torifo/design-beauty-salon-wabi) — 和モダン・侘び寂び
