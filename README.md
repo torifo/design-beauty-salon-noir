@@ -70,3 +70,13 @@ Restart the agent; it is matched automatically by the skill's `description` (ski
 - [`ivoire`](https://github.com/torifo/design-beauty-salon-ivoire) — 銀座白基調メゾン
 - [`rouge`](https://github.com/torifo/design-beauty-salon-rouge) — フレンチ・ベルベット
 - [`wabi`](https://github.com/torifo/design-beauty-salon-wabi) — 和モダン・侘び寂び
+
+## ライセンス
+
+© 2026 torifo. All rights reserved.
+
+無断での利用・改変・再配布はできません。
+
+同梱の `SKILL.md` を手元のエージェントに読ませて、デザインの参考にすることはできます。
+
+写真は Unsplash のもので、[Unsplash License](https://unsplash.com/license) に従います。
